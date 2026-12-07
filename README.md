@@ -6,6 +6,8 @@ Predicting the ticket price of Indian domestic flights from the airline, route, 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32)
 
+[Notebook Walkthrough](https://img.shields.io/badge/LightGBM-2E7D32](https://drive.google.com/file/d/1MAwI8AJjD_vwW4GB15wT6UIyu0niLLxn/view?usp=drive_link))
+
 This is a regression problem from a Kaggle competition, scored with **R²**. I started from a Linear Regression baseline, compared nine models, and reached an **R² of 0.974** (5-fold cross-validation) with a feature-engineered LightGBM model.
 
 [Notebook](notebook.ipynb) · [Kaggle competition](https://www.kaggle.com/competitions/mlp-sept-2026-ka-1)
